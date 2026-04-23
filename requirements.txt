@@ -1,0 +1,6 @@
+pandas
+openpyxl
+python-dateutil
+pytest
+PySide6
+pydantic
