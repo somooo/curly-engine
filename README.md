@@ -37,14 +37,27 @@ Phase 1 implemented (core import + validation pipeline, no GUI yet):
 
 ## Run locally
 
+### Windows 11 (PowerShell)
+
+```powershell
+py -3 -m pip install -r requirements.txt
+py -3 main.py C:\path\to\workbook.xlsx
+```
+
+### macOS / Linux
+
 ```bash
-pip install -r requirements.txt
-python main.py /path/to/workbook.xlsx
+python3 -m pip install -r requirements.txt
+python3 main.py /path/to/workbook.xlsx
 ```
 
 ## Quick laptop test (one command)
 
 If you want a ready-made workbook to verify everything quickly:
+
+```powershell
+py -3 quick_test.py
+```
 
 ```bash
 python3 quick_test.py

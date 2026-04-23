@@ -1,7 +1,7 @@
 """Create a sample workbook and run the Phase 1 pipeline.
 
 Usage:
-    python3 quick_test.py
+    python quick_test.py
 """
 
 from __future__ import annotations
@@ -78,7 +78,8 @@ def build_sample_workbook(output_path: Path) -> Path:
 
 def run_phase1_cli(workbook_path: Path) -> int:
     """Run the current CLI so laptop users can test with one command."""
-    cmd = [sys.executable, "main.py", str(workbook_path)]
+    script_path = Path(__file__).resolve().parent / "main.py"
+    cmd = [sys.executable, str(script_path), str(workbook_path)]
     print("Running:", " ".join(cmd), flush=True)
     print("-" * 80, flush=True)
     completed = subprocess.run(cmd, check=False)
