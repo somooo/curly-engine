@@ -42,6 +42,19 @@ pip install -r requirements.txt
 python main.py /path/to/workbook.xlsx
 ```
 
+## Quick laptop test (one command)
+
+If you want a ready-made workbook to verify everything quickly:
+
+```bash
+python3 quick_test.py
+```
+
+This will:
+- generate `data/sample_input/phase1_sample.xlsx`
+- run the Phase 1 CLI (`main.py`) against it
+- print summary and validation output in your terminal
+
 ## Future extensions
 
 - Deterministic automation engine (Phase 2)
