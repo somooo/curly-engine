@@ -1,0 +1,1 @@
+"""Common Excel utilities placeholder."""

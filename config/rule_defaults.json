@@ -1,0 +1,6 @@
+{
+  "max_consecutive_duty_days": 6,
+  "day_weekend_days": ["FRIDAY", "SATURDAY"],
+  "night_weekend_days": ["THURSDAY", "FRIDAY"],
+  "protected_leave_markers": ["VAC", "OFF"]
+}
